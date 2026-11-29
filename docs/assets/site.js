@@ -1,8 +1,8 @@
 // Shared page furniture for the chaos docs: the contents column, the theme
 // switch and the code boxes. Add each topic page to PAGES as it is written.
 
-import * as A from "./chaos.js?v=eab0d12df1";
-import { mountRunboxes } from "./runbox.js?v=eab0d12df1";
+import * as A from "./chaos.js?v=edb8eb9b11";
+import { mountRunboxes } from "./runbox.js?v=edb8eb9b11";
 
 export { A };
 
